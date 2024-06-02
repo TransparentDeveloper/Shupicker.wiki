@@ -1,4 +1,4 @@
-_shupicker 설계/개발 문서_
+# _shupicker 설계/개발 문서_
 
 
 - init: “프로젝트 시작, 초기 설정”
