@@ -1,6 +1,6 @@
 # _shupicker 설계/개발 문서_
 
-
+_(* version 1.0.0_ 기준)_
 - init: “프로젝트 시작, 초기 설정”
 - feat: “새로운 기능”
 - remove: “파일을 삭제하는 작업만 수행한 경우”
@@ -9,7 +9,7 @@
 - comment: “필요한 주석 추가 및 변경”
 - refactor: “기능, 코드 개선”
 - design: “기능 없이 디자인, 퍼블리싱 작업”
-- depend-add: “의존성 추가”
-- depend-remove: “의존성 삭제”
+- add: “의존성 추가”
+- remove: “의존성 삭제”
 - config: “설정 추가/수정/삭제”
 - chore: “단순 작업”
