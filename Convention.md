@@ -22,5 +22,5 @@
 <br/>
 
 
-## Branch 이름
+# Branch 이름
 `version`-`tag`/`issue`
