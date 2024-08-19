@@ -17,6 +17,8 @@
 | component| 컴포넌트 분리    |
 | remove   | 파일/폴더 삭제 |
 | delete   | 코드 삭제    |
+| test     | 테스트 코드 추가 |
+
 
 <br/>
 <br/>
